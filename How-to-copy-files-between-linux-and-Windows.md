@@ -13,7 +13,7 @@
 
 ![image](https://user-images.githubusercontent.com/61678525/194974046-3e693e1f-e6c9-462f-a7ed-96768e8bfd31.png)
 
-* Run pscp command to transfer files:
+* Run pscp command to transfer file:
 
 
 ![image](https://user-images.githubusercontent.com/61678525/194973747-5dbc8eac-2b39-406d-8ede-f639b8723e1b.png)
